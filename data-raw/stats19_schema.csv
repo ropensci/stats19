@@ -1420,7 +1420,7 @@ collision,collision_adjusted_slight,NA,NA,NA,numeric
 vehicle,collision_index,NA,NA,unique value for each collision. The collision_index combines the collision_year and collision_ref_no to form a unique ID. It can be used to join to Vehicle and Casualty,character
 vehicle,collision_year,NA,NA,NA,numeric
 vehicle,collision_ref_no,NA,NA,"In year id used by the police to reference a collision. It is not unique outside of the year, use collision_index for linking to other years",character
-vehicle,vehicle_reference,NA,NA,unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle,character
+vehicle,vehicle_reference,NA,NA,unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle. Reference numbers can change and should not be assumed to range from 1 to number_of_vehicles.,character
 vehicle,vehicle_type,1,Pedal cycle,NA,character
 vehicle,vehicle_type,2,Motorcycle 50cc and under,NA,character
 vehicle,vehicle_type,3,Motorcycle 125cc and under,category introduced in 1999 specification,character
@@ -1686,7 +1686,7 @@ vehicle,driver_distance_banding,-1,NA,field introduced in 2023,character
 casualty,collision_index,NA,NA,unique value for each collision. The collision_index combines the collision_year and collision_ref_no to form a unique ID. It can be used to join to Vehicle and Casualty,character
 casualty,collision_year,NA,NA,NA,numeric
 casualty,collision_ref_no,NA,NA,"In year id used by the police to reference a collision. It is not unique outside of the year, use collision_index for linking to other years",character
-casualty,vehicle_reference,NA,NA,unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle,character
+casualty,vehicle_reference,NA,NA,unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle. Reference numbers can change and should not be assumed to range from 1 to number_of_vehicles.,character
 casualty,casualty_reference,NA,NA,unique value for each casualty in a singular accident (historical years may be unique to a singular vehicle in a road accident),character
 casualty,casualty_class,1,Driver or rider,NA,character
 casualty,casualty_class,2,Passenger,NA,character
@@ -1818,7 +1818,7 @@ historical_revisions,accident_index,NA,NA,unique value for each accident. The ac
 historical_revisions,accident_year,NA,NA,NA,numeric
 historical_revisions,accident_ref_no,NA,NA,"In year id used by the police to reference a collision. It is not unique outside of the year, use accident_index for linking to other years",character
 historical_revisions,police_force,NA,NA,(See above),character
-historical_revisions,vehicle_reference,NA,NA,unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle,character
+historical_revisions,vehicle_reference,NA,NA,unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle. Reference numbers can change and should not be assumed to range from 1 to number_of_vehicles.,character
 historical_revisions,casualty_reference,NA,NA,unique value for each casualty in a singular accident (historical years may be unique to a singular vehicle in a road accident),character
 historical_revisions,variable,NA,NA,(See police_force values in accident listings for values),character
 historical_revisions,previously_published_value,NA,NA,NA,character
