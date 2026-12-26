@@ -114,3 +114,13 @@ test_that("format_collisions creates valid POSIXct datetime at midnight 00:00 (f
   expect_s3_class(formatted$datetime, "POSIXct")
   expect_equal(format(formatted$datetime, "%H:%M"), "00:00")
 })
+
+test_that("schema notes warn that vehicle_reference may not range from 1 to number_of_vehicles (#308)", {
+  veh_var_notes = stats19_variables$note[stats19_variables$variable == "vehicle_reference"]
+  veh_sch_notes = stats19_schema$note[stats19_schema$variable == "vehicle_reference"]
+
+  expect_gt(length(veh_var_notes), 0)
+  expect_gt(length(veh_sch_notes), 0)
+  expect_true(all(grepl("number_of_vehicles", veh_var_notes, fixed = TRUE)))
+  expect_true(all(grepl("number_of_vehicles", veh_sch_notes, fixed = TRUE)))
+})

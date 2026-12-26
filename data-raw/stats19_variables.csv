@@ -22,7 +22,7 @@ casualty,pedestrian_location,NA,character
 casualty,pedestrian_movement,NA,character
 casualty,pedestrian_road_maintenance_worker,NA,character
 casualty,sex_of_casualty,NA,character
-casualty,vehicle_reference,unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle,character
+casualty,vehicle_reference,unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle. Reference numbers can change and should not be assumed to range from 1 to number_of_vehicles.,character
 collision,carriageway_hazards,New field added with the 2024 data - data collected in or converted to the 2024 STATS19 specification,character
 collision,carriageway_hazards_historic,data collected in the 2011 STATS19 specification (or earlier),character
 collision,collision_adjusted_serious,NA,numeric
@@ -78,7 +78,7 @@ historical_revisions,police_force,(See above),character
 historical_revisions,previously_published_value,NA,character
 historical_revisions,replacement_value,NA,character
 historical_revisions,variable,(See police_force values in accident listings for values),character
-historical_revisions,vehicle_reference,unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle,character
+historical_revisions,vehicle_reference,unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle. Reference numbers can change and should not be assumed to range from 1 to number_of_vehicles.,character
 vehicle,age_band_of_driver,NA,character
 vehicle,age_of_driver,NA,numeric
 vehicle,age_of_vehicle,NA,numeric
@@ -109,5 +109,5 @@ vehicle,vehicle_location_restricted_lane,New field added with the 2024 data - da
 vehicle,vehicle_location_restricted_lane_historic,data collected in the 2011 STATS19 specification (or earlier),character
 vehicle,vehicle_manoeuvre,New field added with the 2024 data - data collected in or converted to the 2024 STATS19 specification,character
 vehicle,vehicle_manoeuvre_historic,data collected in the 2011 STATS19 specification (or earlier),character
-vehicle,vehicle_reference,unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle,character
+vehicle,vehicle_reference,unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle. Reference numbers can change and should not be assumed to range from 1 to number_of_vehicles.,character
 vehicle,vehicle_type,NA,character

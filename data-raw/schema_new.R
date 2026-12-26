@@ -52,6 +52,8 @@ stats19_variables_dft$type[
 
 # Save the updated variables
 stats_19_variables_old = read_csv("data-raw/stats19_variables.csv")
+vehicle_ref_note = "unique value for each vehicle in a singular accident. Can be used to join a Casualty to a vehicle. Reference numbers can change and should not be assumed to range from 1 to number_of_vehicles."
+stats19_variables_dft$note[stats19_variables_dft$variable == "vehicle_reference"] = vehicle_ref_note
 stats19_variables = stats19_variables_dft
 waldo::compare(names(stats_19_variables_old), names(stats19_variables)) # Same names
 waldo::compare(stats_19_variables_old, stats19_variables) # Different values
@@ -64,6 +66,7 @@ stats19_schema
 readr::write_csv(stats19_schema, "data-raw/stats19_schema.csv")
 table(stats19_schema_dft$variable)
 stats19_schema_joined = left_join(stats19_schema_dft, stats19_variables_dft %>% select(variable, type))
+stats19_schema_joined$note[stats19_schema_joined$variable == "vehicle_reference"] = vehicle_ref_note
 
 
 # Update the schemas

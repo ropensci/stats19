@@ -28,4 +28,15 @@ instead of filtering on \code{junction_detail} directly. See
 \url{https://github.com/ropensci/stats19/issues/328}.
 }
 
+\section{Known caveat - vehicle_reference}{
+
+\code{vehicle_reference} uniquely identifies each vehicle within a collision
+and can be used to join casualties to vehicles, but reference numbers
+can change and do not necessarily range from 1 to \code{number_of_vehicles}
+(for example, a collision with \code{number_of_vehicles = 3} may have
+\code{vehicle_reference} values 1, 2, and 4). Do not assume
+\code{vehicle_reference} is contiguous or bounded by \code{number_of_vehicles}.
+See \url{https://github.com/ropensci/stats19/issues/308}.
+}
+
 \keyword{datasets}
